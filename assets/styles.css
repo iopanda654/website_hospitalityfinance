@@ -6,3 +6,7 @@
 
 .hero-fee{font-weight:600;color:var(--green);font-size:16px;margin-bottom:12px}.hero-copy h1{font-size:clamp(45px,5vw,72px)}.delivery-grid{row-gap:30px}.eyebrow{font-size:13px}.detail-head .eyebrow{font-size:13px}.footer .wordmark small,.wordmark small{font-size:10px}
 @media(max-width:780px){.hero-copy h1{font-size:clamp(44px,9vw,65px)}.delivery-grid{row-gap:16px}}
+
+/* Hospitality Finance Partners wordmark — three-stroke identity. */
+.brand{gap:14px}.brand-mark{display:inline-flex;align-items:center;justify-content:center;gap:5px;flex:none;width:33px;height:39px;padding:0 3px}.brand-mark i{display:block;width:4px;height:26px;background:var(--green);transform:skew(-17deg)}.brand-mark i:nth-child(2){height:35px}.wordmark{font:22px/1.06 var(--serif);letter-spacing:-.045em}.wordmark>span{display:block;white-space:nowrap}.footer .brand-mark i{background:#ecf0e9}
+@media(max-width:420px){.brand{gap:12px}.wordmark{font-size:20px}.brand-mark{width:29px;gap:4px}.brand-mark i{height:23px}.brand-mark i:nth-child(2){height:31px}}
